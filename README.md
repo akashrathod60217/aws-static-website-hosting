@@ -13,8 +13,6 @@ This project demonstrates how to host a static website using AWS S3.
 4. Uploaded index.html file
 5. Added bucket policy for public access
 
-## 🌐 Live Website
-http://akyo8010.s3-website.ap-south-1.amazonaws.com/
 
 ## 📷 Screenshots
 
