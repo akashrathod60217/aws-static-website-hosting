@@ -1,7 +1,7 @@
 # AWS Static Website Hosting
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
-![Project](https://img.shields.io/badge/AWS-Cloud-orange)
+![Project](https://img.shields.io/badge/Project-Cloud-orange)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## 📌 Description
