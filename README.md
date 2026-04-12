@@ -1,5 +1,9 @@
 # AWS Static Website Hosting
 
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
+![Project](https://img.shields.io/badge/Project-DevOps-blue)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
 ## 📌 Description
 This project demonstrates how to host a static website using AWS S3.
 
