@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## 📌 Description
-This project demonstrates how to host a static website using AWS S3.
+This Project demonstrates how to host a static website using AWS S3.
 
 ## 🛠️ Services Used
 - Amazon S3
